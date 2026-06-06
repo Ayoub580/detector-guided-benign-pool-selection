@@ -1,0 +1,12 @@
+numpy==1.26.4
+pandas==2.3.3
+matplotlib==3.10.8
+scikit-learn
+torch
+tqdm
+lief
+python-magic
+pefile
+secml
+git+https://github.com/pralab/secml_malware.git
+git+https://github.com/elastic/ember.git

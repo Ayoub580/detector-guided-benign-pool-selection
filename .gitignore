@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+
+# OS/editor
+.DS_Store
+Thumbs.db
+*~
+*.swp
+.idea/
+.vscode/
+
+# Large or sensitive experiment artifacts
+dataset/
+data/
+models/
+*.h5
+*.pt
+*.pth
+*.onnx
+*.joblib
+*.pkl
+*.pickle
+
+# Malware/adversarial binaries and archives
+*.exe
+*.dll
+*.sys
+*.scr
+*.ocx
+*.com
+*.bin
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+selected_files/
+adversarial_samples/
+
+# Local experiment outputs
+runs/
+outputs/
+paper_sweep_results/
+paper_sweep_ember_results/
+vt_transferability_paired_best50/
+malconv-gamma-results/
+ember_results/
+
+# Secrets
+*.key
+*.pem
+vt_api_key.txt
